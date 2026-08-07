@@ -35,7 +35,7 @@
     "@apollo/server": "^4.11.2",
     "@as-integrations/next": "^3.2.0",
     "@boxyhq/metrics": "0.2.9",
-    "@boxyhq/react-ui": "3.3.45",
+    "@boxyhq/react-ui": "3.5.3",
     "@boxyhq/saml-jackson": "1.30.0",
     "@cubejs-client/react": "^1.0.0",
     "@heroicons/react": "2.1.5",
